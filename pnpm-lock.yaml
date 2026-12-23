@@ -12,8 +12,8 @@ importers:
         specifier: 0.5.2
         version: 0.5.2
       hono:
-        specifier: 4.13.23
-        version: 4.13.23
+        specifier: 5.0.5
+        version: 5.0.5
     devDependencies:
       '@commitlint/cli':
         specifier: 21.3.0
@@ -996,9 +996,9 @@ packages:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
     engines: {node: '>=20'}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.5:
+    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
+    engines: {node: '>=22.12.0'}
 
   import-fresh@3.3.1:
     resolution: {integrity: sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==}
@@ -2079,7 +2079,7 @@ snapshots:
     dependencies:
       ini: 6.0.0
 
-  hono@4.13.23: {}
+  hono@5.0.5: {}
 
   import-fresh@3.3.1:
     dependencies:
